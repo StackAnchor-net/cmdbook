@@ -109,3 +109,7 @@ nav:
       - Applications: argocd/apps.md
       - Sync & rollback: argocd/sync-rollback.md
       - Debugging: argocd/debugging.md
+  - GitHub CLI:
+      - Pull requests: github-cli/prs.md
+      - Actions: github-cli/actions.md
+      - Releases: github-cli/releases.md

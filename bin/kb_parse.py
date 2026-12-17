@@ -30,6 +30,7 @@ CATEGORY_NAMES = {
     "tls": "TLS",
     "jq-yq": "jq & yq",
     "argocd": "Argo CD",
+    "github-cli": "GitHub CLI",
 }
 
 
