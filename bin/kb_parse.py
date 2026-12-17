@@ -29,6 +29,7 @@ CATEGORY_NAMES = {
     "ssh": "SSH",
     "tls": "TLS",
     "jq-yq": "jq & yq",
+    "argocd": "Argo CD",
 }
 
 

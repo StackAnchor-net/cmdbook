@@ -16,6 +16,7 @@ The same Markdown feeds this website and a local terminal picker, `kb`.
 - [SSH](ssh/keys.md)
 - [TLS](tls/inspect.md)
 - [jq & yq](jq-yq/jq.md)
+- [Argo CD](argocd/apps.md)
 
 ## Content convention
 

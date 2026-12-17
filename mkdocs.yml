@@ -105,3 +105,7 @@ nav:
   - jq & yq:
       - jq: jq-yq/jq.md
       - yq: jq-yq/yq.md
+  - Argo CD:
+      - Applications: argocd/apps.md
+      - Sync & rollback: argocd/sync-rollback.md
+      - Debugging: argocd/debugging.md
