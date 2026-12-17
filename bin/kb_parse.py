@@ -28,6 +28,7 @@ CATEGORY_NAMES = {
     "aws": "AWS",
     "ssh": "SSH",
     "tls": "TLS",
+    "jq-yq": "jq & yq",
 }
 
 

@@ -102,3 +102,6 @@ nav:
       - Check remote endpoints: tls/remote.md
       - Keys & CSRs: tls/keys-csr.md
       - Convert formats: tls/convert.md
+  - jq & yq:
+      - jq: jq-yq/jq.md
+      - yq: jq-yq/yq.md

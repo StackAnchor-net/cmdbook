@@ -15,6 +15,7 @@ The same Markdown feeds this website and a local terminal picker, `kb`.
 - [AWS](aws/identity.md)
 - [SSH](ssh/keys.md)
 - [TLS](tls/inspect.md)
+- [jq & yq](jq-yq/jq.md)
 
 ## Content convention
 
