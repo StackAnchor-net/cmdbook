@@ -137,3 +137,7 @@ nav:
   - WireGuard:
       - Keys & peers: wireguard/keys-peers.md
       - Diagnostics: wireguard/diagnostics.md
+  - OpenStack:
+      - Servers: openstack/servers.md
+      - Networks & routers: openstack/networks.md
+      - Images & volumes: openstack/images-volumes.md

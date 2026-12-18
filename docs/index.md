@@ -23,6 +23,7 @@ The same Markdown feeds this website and a local terminal picker, `kb`.
 - [PostgreSQL](postgres/inspect.md)
 - [Firewall](firewall/ufw.md)
 - [WireGuard](wireguard/keys-peers.md)
+- [OpenStack](openstack/servers.md)
 
 ## Content convention
 

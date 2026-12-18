@@ -36,6 +36,7 @@ CATEGORY_NAMES = {
     "postgres": "PostgreSQL",
     "firewall": "Firewall",
     "wireguard": "WireGuard",
+    "openstack": "OpenStack",
 }
 
 
