@@ -18,6 +18,7 @@ The same Markdown feeds this website and a local terminal picker, `kb`.
 - [jq & yq](jq-yq/jq.md)
 - [Argo CD](argocd/apps.md)
 - [GitHub CLI](github-cli/prs.md)
+- [OpenSSL certificates](openssl-certs/inspect.md)
 
 ## Content convention
 

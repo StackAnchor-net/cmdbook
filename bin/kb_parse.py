@@ -31,6 +31,7 @@ CATEGORY_NAMES = {
     "jq-yq": "jq & yq",
     "argocd": "Argo CD",
     "github-cli": "GitHub CLI",
+    "openssl-certs": "OpenSSL certificates",
 }
 
 

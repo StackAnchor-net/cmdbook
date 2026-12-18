@@ -114,17 +114,27 @@ class ContentTests(unittest.TestCase):
         self.assertFalse(errors, "\n" + "\n".join(errors))
 
     def test_no_duplicate_commands(self):
+        """A command must not appear twice within one page or within one category.
+
+        The same command may legitimately appear in two categories when both front
+        ends need it there -- `openssl x509 -in <cert.pem> -noout -text` belongs to
+        both TLS and OpenSSL certificates, for example. What stays forbidden is a
+        copy-paste duplicate inside a single category, which is what makes `kb` show
+        the same entry twice under one heading.
+        """
         seen, errors = {}, []
         for p in md_files():
+            category = p.relative_to(DOCS).parts[0]
             for line, _, text in bash_blocks(p):
                 key = " ".join(text.split())
                 if not key:
                     continue
                 here = f"{rel(p)}:{line}"
-                if key in seen:
-                    errors.append(f"duplicate command {key!r}: {seen[key]} and {here}")
+                scoped = (category, key)
+                if scoped in seen:
+                    errors.append(f"duplicate command {key!r} in category {category}: {seen[scoped]} and {here}")
                 else:
-                    seen[key] = here
+                    seen[scoped] = here
         self.assertFalse(errors, "\n" + "\n".join(errors))
 
     def test_nav_matches_files(self):

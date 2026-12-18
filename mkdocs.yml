@@ -113,3 +113,7 @@ nav:
       - Pull requests: github-cli/prs.md
       - Actions: github-cli/actions.md
       - Releases: github-cli/releases.md
+  - OpenSSL certificates:
+      - Inspect: openssl-certs/inspect.md
+      - Verify chains: openssl-certs/verify-chain.md
+      - CSRs & self-signed: openssl-certs/csr-selfsigned.md
