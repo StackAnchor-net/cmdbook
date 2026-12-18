@@ -53,6 +53,9 @@ nav:
       - Debugging: kubernetes/debugging.md
       - Networking: kubernetes/networking.md
       - Config: kubernetes/config.md
+      - RBAC: kubernetes/rbac.md
+      - Storage and PVCs: kubernetes/storage-pvc.md
+      - Nodes and draining: kubernetes/nodes-drain.md
   - Docker:
       - Containers: docker/containers.md
       - Images: docker/images.md
