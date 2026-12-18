@@ -68,6 +68,9 @@ nav:
       - Files: linux/files.md
       - Text: linux/text.md
       - Troubleshooting: linux/troubleshooting.md
+      - journalctl: linux/journalctl.md
+      - Users and permissions: linux/users-permissions.md
+      - Cron and timers: linux/cron-timers.md
   - Networking:
       - DNS: networking/dns.md
       - IP & sockets: networking/ip-ss.md
