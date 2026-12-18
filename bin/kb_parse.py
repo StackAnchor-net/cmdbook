@@ -33,6 +33,9 @@ CATEGORY_NAMES = {
     "github-cli": "GitHub CLI",
     "openssl-certs": "OpenSSL certificates",
     "sops-age": "SOPS & age",
+    "postgres": "PostgreSQL",
+    "firewall": "Firewall",
+    "wireguard": "WireGuard",
 }
 
 

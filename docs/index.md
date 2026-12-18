@@ -20,6 +20,7 @@ The same Markdown feeds this website and a local terminal picker, `kb`.
 - [GitHub CLI](github-cli/prs.md)
 - [OpenSSL certificates](openssl-certs/inspect.md)
 - [SOPS & age](sops-age/encrypt-decrypt.md)
+- [PostgreSQL](postgres/inspect.md)
 
 ## Content convention
 

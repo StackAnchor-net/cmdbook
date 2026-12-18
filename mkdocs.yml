@@ -120,3 +120,7 @@ nav:
   - SOPS & age:
       - Encrypt & decrypt: sops-age/encrypt-decrypt.md
       - Keys & rotation: sops-age/keys-rotation.md
+  - PostgreSQL:
+      - Inspect: postgres/inspect.md
+      - Locks & queries: postgres/locks-queries.md
+      - Backup & restore: postgres/backup-restore.md
