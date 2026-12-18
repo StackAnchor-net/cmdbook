@@ -124,3 +124,6 @@ nav:
       - Inspect: postgres/inspect.md
       - Locks & queries: postgres/locks-queries.md
       - Backup & restore: postgres/backup-restore.md
+  - Firewall:
+      - ufw: firewall/ufw.md
+      - nftables: firewall/nftables.md
