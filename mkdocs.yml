@@ -117,3 +117,6 @@ nav:
       - Inspect: openssl-certs/inspect.md
       - Verify chains: openssl-certs/verify-chain.md
       - CSRs & self-signed: openssl-certs/csr-selfsigned.md
+  - SOPS & age:
+      - Encrypt & decrypt: sops-age/encrypt-decrypt.md
+      - Keys & rotation: sops-age/keys-rotation.md

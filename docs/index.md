@@ -19,6 +19,7 @@ The same Markdown feeds this website and a local terminal picker, `kb`.
 - [Argo CD](argocd/apps.md)
 - [GitHub CLI](github-cli/prs.md)
 - [OpenSSL certificates](openssl-certs/inspect.md)
+- [SOPS & age](sops-age/encrypt-decrypt.md)
 
 ## Content convention
 

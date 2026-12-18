@@ -32,6 +32,7 @@ CATEGORY_NAMES = {
     "argocd": "Argo CD",
     "github-cli": "GitHub CLI",
     "openssl-certs": "OpenSSL certificates",
+    "sops-age": "SOPS & age",
 }
 
 
