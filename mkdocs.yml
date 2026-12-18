@@ -90,6 +90,7 @@ nav:
   - Terraform:
       - Core workflow: terraform/workflow.md
       - State: terraform/state.md
+      - Import & move: terraform/import-move.md
       - Workspaces & modules: terraform/workspaces.md
       - Debugging & formatting: terraform/debugging.md
   - AWS:
