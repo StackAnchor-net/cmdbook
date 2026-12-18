@@ -22,6 +22,7 @@ The same Markdown feeds this website and a local terminal picker, `kb`.
 - [SOPS & age](sops-age/encrypt-decrypt.md)
 - [PostgreSQL](postgres/inspect.md)
 - [Firewall](firewall/ufw.md)
+- [WireGuard](wireguard/keys-peers.md)
 
 ## Content convention
 

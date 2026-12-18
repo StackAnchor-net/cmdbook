@@ -127,3 +127,6 @@ nav:
   - Firewall:
       - ufw: firewall/ufw.md
       - nftables: firewall/nftables.md
+  - WireGuard:
+      - Keys & peers: wireguard/keys-peers.md
+      - Diagnostics: wireguard/diagnostics.md
