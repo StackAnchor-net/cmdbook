@@ -63,9 +63,11 @@ nav:
       - Cleanup: docker/cleanup.md
   - Linux:
       - Processes: linux/processes.md
+      - Process tools: linux/process-tools.md
       - Disk: linux/disk.md
       - systemd: linux/systemd.md
       - Files: linux/files.md
+      - File ops: linux/file-ops.md
       - Text: linux/text.md
       - Troubleshooting: linux/troubleshooting.md
       - journalctl: linux/journalctl.md
